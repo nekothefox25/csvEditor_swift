@@ -1,0 +1,32 @@
+func handleCSV(y: Int, x: Int) {
+	print("\(y)")
+}
+
+var running = true
+
+while running {
+	print("Commands(create, exit): ")
+	var command = readLine()
+	switch command {
+		case "exit":
+			print("exiting...")
+			running = false
+			break
+		case "create":
+			print("Enter Y length: ")
+			var YS = readLine()
+			if var Y = Int(YS) {
+				print("Enter X length: ")
+				var XS = readLine()
+				if var X: Int = Int(XS) {
+					handleCSV(y: Y, x: X)
+				} else {
+					print("not a number")
+				}
+			} else {
+				print("not a number")
+			}
+		default:
+			print("unkown command!")
+	}
+}
